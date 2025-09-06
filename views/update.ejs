@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Card</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <h1 class="h1">Update Card</h1>
+  <div class="form">
+    <form action="/edit/<%= user._id %>" method="post">
+      <input type="text" name="name" placeholder="Enter your name" id="name" value="<%= user.name %>">
+      <input type="email" name="email" placeholder="Enter your email" id="email" value="<%= user.email %>">
+      <input type="text" name="info" placeholder="Enter your info" id="info" value="<%= user.info %>">
+      <input type="text" name="image" placeholder="image url" id="profile" value="<%= user.image %>">
+      <button style="background-color: rgb(180, 169, 18);" type="submit" id="Create">Update</button>
+    </form>
+  </div>
+</body>
+
+</html>
